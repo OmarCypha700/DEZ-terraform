@@ -1,3 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.ipynb_checkpoints
+/data/
+.env
+
 # Local .terraform directories
 .terraform/
 
